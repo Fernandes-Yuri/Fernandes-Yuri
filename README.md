@@ -1,33 +1,45 @@
 # Yuri Fernandes 👋
 
-Analista e Desenvolvedor | Sistemas Distribuídos & Mobile
+Desenvolvedor Android & Sistemas Web | Braga Tech
 
-Desenvolvo sistemas distribuídos, aplicações móveis de alta criticidade e microsserviços. Minhas principais ferramentas: **Python**, **Kotlin** (Android nativo, Jetpack Compose), **FastAPI**, **TypeScript/React** e **PostgreSQL**, com foco em **segurança Zero-Trust**, **LGPD** e automação de CI/CD com **GitHub Actions**.
+Construo aplicativos Android nativos e sistemas web com foco em **desempenho**, **código aberto**, **privacidade** e automação de CI/CD com **GitHub Actions**. Minhas principais ferramentas hoje: **Kotlin** (Jetpack Compose, Room + SQLCipher), **TypeScript / React** e **Python / FastAPI**.
 
 ---
 
 ## 🚀 Em destaque
 
-### Braga Saúde — Plataforma de autocuidado e cuidador remoto
+### [Cido](https://github.com/Fernandes-Yuri/cido) — Finanças pessoais *local-first* para Android
 
-App Android nativo (Kotlin + Jetpack Compose), backend FastAPI/Python, portal Next.js e infra AWS (EC2 + RDS PostgreSQL). Deploys 100% automatizados via GitHub Actions + AWS SSM.
+Aplicativo Android nativo, gratuito e de código aberto (Apache-2.0) que mantém os dados financeiros criptografados no aparelho com **Room + SQLCipher** e backup opcional `.vault` (**Argon2id + AES-256-GCM**). Inclui comparação de preços, leitura de notas fiscais/cupons (OCR/QR), importação de extratos `.OFX`/`.CSV`, relatórios offline (PDF/CSV) e consultor local em português — sem anúncios, paywalls ou conta própria.
 
-🔗 https://bragasaude.online
+🔗 [Google Play (teste aberto)](https://play.google.com/store/apps/details?id=br.com.cido) · [Site](https://cido.web.app) · [Código-fonte](https://github.com/Fernandes-Yuri/cido)
+
+### [Braga Tech](https://github.com/Fernandes-Yuri/bragatech) — Estúdio independente de software
+
+Vitrine e projetos de aplicativos Android nativos e sistemas web desenvolvidos com foco em simplicidade, confiabilidade e privacidade.
+
+🔗 [Site](https://bragatech.web.app) · [Código-fonte](https://github.com/Fernandes-Yuri/bragatech)
+
+---
+
+## 📦 Projetos anteriores
+
+- **Braga Saúde** *(arquivado)* — plataforma de autocuidado e cuidador remoto com app Android (Kotlin/Compose), API FastAPI/Python, portal Next.js e deploys automatizados via GitHub Actions + AWS SSM.
 
 ---
 
 ## 🛠️ Stack
 
-Python · FastAPI · Kotlin · Android Compose · TypeScript · Next.js · PostgreSQL · AWS · Docker · GitHub Actions
+Kotlin · Jetpack Compose · Room / SQLCipher · TypeScript · React · Next.js · Python · FastAPI · PostgreSQL · Docker · Firebase · GitHub Actions
 
 ---
 
-## 📊 GitHub
+## 📊 Status
 
-![Status](https://img.shields.io/badge/Status-Ativo-10B981?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Ativo-10B981?style=for-the-badge) ![Cido](https://img.shields.io/badge/Cido-Teste%20Aberto%201.9-1B222A?style=for-the-badge&logo=googleplay&logoColor=white)
 
 ---
 
 ## 📫 Contato
 
-[Email](mailto:workfjsyuri@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yuri-fernandes-901247385) · [Hugging Face](https://huggingface.co/fernandes-yuri)
+[Braga Tech](https://bragatech.web.app) · [Email](mailto:workfjsyuri@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yuri-fernandes-901247385) · [Hugging Face](https://huggingface.co/fernandes-yuri)
