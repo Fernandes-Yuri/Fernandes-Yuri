@@ -1,6 +1,6 @@
 # Yuri Fernandes 👋
 
-Desenvolvedor Android & Sistemas Web | Braga Tech
+Desenvolvedor Android & Sistemas Web | Braga Cipher
 
 Construo aplicativos Android nativos e sistemas web com foco em **desempenho**, **código aberto**, **privacidade** e automação de CI/CD com **GitHub Actions**. Minhas principais ferramentas hoje: **Kotlin** (Jetpack Compose, Room + SQLCipher), **TypeScript / React** e **Python / FastAPI**.
 
@@ -14,11 +14,11 @@ Aplicativo Android nativo, gratuito e de código aberto (Apache-2.0) que mantém
 
 🔗 [Google Play (teste aberto)](https://play.google.com/store/apps/details?id=br.com.cido) · [Site](https://cido.web.app) · [Código-fonte](https://github.com/Fernandes-Yuri/cido)
 
-### [Braga Tech](https://github.com/Fernandes-Yuri/bragatech) — Estúdio independente de software
+### [Braga Cipher](https://github.com/Fernandes-Yuri/bragacipher) — Estúdio independente de software
 
 Vitrine e projetos de aplicativos Android nativos e sistemas web desenvolvidos com foco em simplicidade, confiabilidade e privacidade.
 
-🔗 [Site](https://bragatech.web.app) · [Código-fonte](https://github.com/Fernandes-Yuri/bragatech)
+🔗 [Site](https://bragacipher.web.app) · [Código-fonte](https://github.com/Fernandes-Yuri/bragacipher)
 
 ---
 
@@ -42,4 +42,4 @@ Kotlin · Jetpack Compose · Room / SQLCipher · TypeScript · React · Next.js 
 
 ## 📫 Contato
 
-[Braga Tech](https://bragatech.web.app) · [Email](mailto:workfjsyuri@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yuri-fernandes-901247385) · [Hugging Face](https://huggingface.co/fernandes-yuri)
+[Braga Cipher](https://bragacipher.web.app) · [Email](mailto:workfjsyuri@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yuri-fernandes-901247385) · [Hugging Face](https://huggingface.co/fernandes-yuri)
